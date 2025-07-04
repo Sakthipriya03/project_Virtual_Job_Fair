@@ -1,0 +1,8 @@
+# Ignore build artifacts and node_modules
+node_modules/
+build/
+dist/
+
+# Optional: ignore config or scripts if not needed
+scripts/
+*.config.js
